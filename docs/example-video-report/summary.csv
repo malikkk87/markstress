@@ -1,0 +1,27 @@
+method,family,level,attack,n,bit_acc_mean,bit_acc_std,detection_rate,errors
+dct-qim (frame-wise),No attack,,No attack,6,1.0,0.0,1.0,0
+dct-qim (frame-wise),H.264,CRF 18,H.264 CRF 18,6,1.0,0.0,1.0,0
+dct-qim (frame-wise),H.264,CRF 23,H.264 CRF 23,6,1.0,0.0,1.0,0
+dct-qim (frame-wise),H.264,CRF 28,H.264 CRF 28,6,0.96875,0.02551551815399144,1.0,0
+dct-qim (frame-wise),H.264,CRF 33,H.264 CRF 33,6,0.5572916666666666,0.097855699104458,0.0,0
+dct-qim (frame-wise),H.264,CRF 38,H.264 CRF 38,6,0.4791666666666667,0.0914058790353346,0.0,0
+dct-qim (frame-wise),H.265,CRF 23,H.265 CRF 23,6,1.0,0.0,1.0,0
+dct-qim (frame-wise),H.265,CRF 28,H.265 CRF 28,6,0.9166666666666666,0.06421264586426018,0.6666666666666666,0
+dct-qim (frame-wise),H.265,CRF 33,H.265 CRF 33,6,0.609375,0.12203515118604147,0.0,0
+dct-qim (frame-wise),Downscale ×0.5 + H.264 CRF 23,,Downscale ×0.5 + H.264 CRF 23,6,0.828125,0.073840869160197,0.16666666666666666,0
+dct-qim (frame-wise),Crop 80% + H.264 CRF 23,,Crop 80% + H.264 CRF 23,6,0.4739583333333333,0.058230936914057015,0.0,0
+dct-qim (frame-wise),Frame drop (1 of 2 kept),,Frame drop (1 of 2 kept),6,1.0,0.0,1.0,0
+dct-qim (frame-wise),Trim (first half kept),,Trim (first half kept),6,1.0,0.0,1.0,0
+imwatermark-dwtdct (frame-wise),No attack,,No attack,6,0.8333333333333334,0.06696979695133996,0.5,0
+imwatermark-dwtdct (frame-wise),H.264,CRF 18,H.264 CRF 18,6,0.6875,0.06909634979907084,0.0,0
+imwatermark-dwtdct (frame-wise),H.264,CRF 23,H.264 CRF 23,6,0.5972222222222222,0.07283394778959386,0.0,0
+imwatermark-dwtdct (frame-wise),H.264,CRF 28,H.264 CRF 28,6,0.5694444444444444,0.05851492898039137,0.0,0
+imwatermark-dwtdct (frame-wise),H.264,CRF 33,H.264 CRF 33,6,0.5833333333333334,0.08920300401850784,0.0,0
+imwatermark-dwtdct (frame-wise),H.264,CRF 38,H.264 CRF 38,6,0.5590277777777778,0.07357506979311491,0.0,0
+imwatermark-dwtdct (frame-wise),H.265,CRF 23,H.265 CRF 23,6,0.5694444444444444,0.06874649261535878,0.0,0
+imwatermark-dwtdct (frame-wise),H.265,CRF 28,H.265 CRF 28,6,0.5868055555555555,0.08282541973525388,0.0,0
+imwatermark-dwtdct (frame-wise),H.265,CRF 33,H.265 CRF 33,6,0.548611111111111,0.04760871250278501,0.0,0
+imwatermark-dwtdct (frame-wise),Downscale ×0.5 + H.264 CRF 23,,Downscale ×0.5 + H.264 CRF 23,6,0.5,0.0,0.0,6
+imwatermark-dwtdct (frame-wise),Crop 80% + H.264 CRF 23,,Crop 80% + H.264 CRF 23,6,0.5,0.0,0.0,6
+imwatermark-dwtdct (frame-wise),Frame drop (1 of 2 kept),,Frame drop (1 of 2 kept),6,0.84375,0.05479074249326215,0.5,0
+imwatermark-dwtdct (frame-wise),Trim (first half kept),,Trim (first half kept),6,0.8506944444444445,0.047227328155331406,0.5,0

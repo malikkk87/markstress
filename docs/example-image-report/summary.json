@@ -1,0 +1,1481 @@
+{
+  "kind": "image",
+  "suite": "standard",
+  "settings": {
+    "markstress_version": "0.1.0",
+    "kind": "image",
+    "suite": "standard",
+    "items": [
+      "coffee",
+      "chelsea",
+      "rocket",
+      "hubble_deep_field",
+      "immunohistochemistry"
+    ],
+    "item_shapes": [
+      [
+        400,
+        600,
+        3
+      ],
+      [
+        300,
+        451,
+        3
+      ],
+      [
+        427,
+        640,
+        3
+      ],
+      [
+        872,
+        1000,
+        3
+      ],
+      [
+        512,
+        512,
+        3
+      ]
+    ],
+    "repeats": 4,
+    "seed": 0,
+    "fpr": 1e-06,
+    "created": "2026-12-07T16:14:53+01:00",
+    "python": "3.13.18"
+  },
+  "methods": [
+    {
+      "name": "dct-qim",
+      "num_bits": 32,
+      "threshold": 30,
+      "threshold_fpr": 1.2316741049289703e-07,
+      "fpr_reachable": true,
+      "params": {
+        "name": "dct-qim",
+        "num_bits": 32,
+        "step": 24.0,
+        "work_size": 256,
+        "coeffs": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "name": "imwatermark-dwtdct",
+      "num_bits": 48,
+      "threshold": 41,
+      "threshold_fpr": 3.1202042194422575e-07,
+      "fpr_reachable": true,
+      "params": {
+        "name": "imwatermark-dwtdct",
+        "num_bits": 48,
+        "method": "dwtDct"
+      }
+    },
+    {
+      "name": "lsb",
+      "num_bits": 32,
+      "threshold": 30,
+      "threshold_fpr": 1.2316741049289703e-07,
+      "fpr_reachable": true,
+      "params": {
+        "name": "lsb",
+        "num_bits": 32
+      }
+    }
+  ],
+  "attacks": [
+    {
+      "family": "No attack",
+      "level": "",
+      "label": "No attack",
+      "axis_label": ""
+    },
+    {
+      "family": "JPEG",
+      "level": "q=90",
+      "label": "JPEG q=90",
+      "axis_label": "quality"
+    },
+    {
+      "family": "JPEG",
+      "level": "q=70",
+      "label": "JPEG q=70",
+      "axis_label": "quality"
+    },
+    {
+      "family": "JPEG",
+      "level": "q=50",
+      "label": "JPEG q=50",
+      "axis_label": "quality"
+    },
+    {
+      "family": "JPEG",
+      "level": "q=30",
+      "label": "JPEG q=30",
+      "axis_label": "quality"
+    },
+    {
+      "family": "WebP",
+      "level": "q=80",
+      "label": "WebP q=80",
+      "axis_label": "quality"
+    },
+    {
+      "family": "WebP",
+      "level": "q=50",
+      "label": "WebP q=50",
+      "axis_label": "quality"
+    },
+    {
+      "family": "Resize",
+      "level": "×0.75",
+      "label": "Resize ×0.75",
+      "axis_label": "scale"
+    },
+    {
+      "family": "Resize",
+      "level": "×0.5",
+      "label": "Resize ×0.5",
+      "axis_label": "scale"
+    },
+    {
+      "family": "Resize",
+      "level": "×0.25",
+      "label": "Resize ×0.25",
+      "axis_label": "scale"
+    },
+    {
+      "family": "Crop",
+      "level": "90%",
+      "label": "Crop 90%",
+      "axis_label": "kept side"
+    },
+    {
+      "family": "Crop",
+      "level": "70%",
+      "label": "Crop 70%",
+      "axis_label": "kept side"
+    },
+    {
+      "family": "Crop",
+      "level": "50%",
+      "label": "Crop 50%",
+      "axis_label": "kept side"
+    },
+    {
+      "family": "Rotation",
+      "level": "2°",
+      "label": "Rotation 2°",
+      "axis_label": "angle"
+    },
+    {
+      "family": "Rotation",
+      "level": "5°",
+      "label": "Rotation 5°",
+      "axis_label": "angle"
+    },
+    {
+      "family": "Rotation",
+      "level": "10°",
+      "label": "Rotation 10°",
+      "axis_label": "angle"
+    },
+    {
+      "family": "Rotation",
+      "level": "30°",
+      "label": "Rotation 30°",
+      "axis_label": "angle"
+    },
+    {
+      "family": "Gaussian noise",
+      "level": "σ=5",
+      "label": "Gaussian noise σ=5",
+      "axis_label": "std (0-255)"
+    },
+    {
+      "family": "Gaussian noise",
+      "level": "σ=10",
+      "label": "Gaussian noise σ=10",
+      "axis_label": "std (0-255)"
+    },
+    {
+      "family": "Gaussian noise",
+      "level": "σ=20",
+      "label": "Gaussian noise σ=20",
+      "axis_label": "std (0-255)"
+    },
+    {
+      "family": "Gaussian blur",
+      "level": "r=1",
+      "label": "Gaussian blur r=1",
+      "axis_label": "radius (px)"
+    },
+    {
+      "family": "Gaussian blur",
+      "level": "r=2",
+      "label": "Gaussian blur r=2",
+      "axis_label": "radius (px)"
+    },
+    {
+      "family": "Gaussian blur",
+      "level": "r=3",
+      "label": "Gaussian blur r=3",
+      "axis_label": "radius (px)"
+    },
+    {
+      "family": "Median filter",
+      "level": "3×3",
+      "label": "Median filter 3×3",
+      "axis_label": "window"
+    },
+    {
+      "family": "Median filter",
+      "level": "5×5",
+      "label": "Median filter 5×5",
+      "axis_label": "window"
+    },
+    {
+      "family": "Brightness",
+      "level": "×0.7",
+      "label": "Brightness ×0.7",
+      "axis_label": "factor"
+    },
+    {
+      "family": "Brightness",
+      "level": "×1.3",
+      "label": "Brightness ×1.3",
+      "axis_label": "factor"
+    },
+    {
+      "family": "Contrast",
+      "level": "×0.7",
+      "label": "Contrast ×0.7",
+      "axis_label": "factor"
+    },
+    {
+      "family": "Contrast",
+      "level": "×1.3",
+      "label": "Contrast ×1.3",
+      "axis_label": "factor"
+    },
+    {
+      "family": "Horizontal flip",
+      "level": "",
+      "label": "Horizontal flip",
+      "axis_label": ""
+    },
+    {
+      "family": "Resize ×0.75 + JPEG q=75",
+      "level": "",
+      "label": "Resize ×0.75 + JPEG q=75",
+      "axis_label": ""
+    }
+  ],
+  "quality": [
+    {
+      "method": "dct-qim",
+      "num_bits": 32,
+      "threshold": 30,
+      "psnr_mean": 46.45980096740675,
+      "psnr_min": 46.20149157301533,
+      "ssim_mean": 0.9929432810105737,
+      "ssim_min": 0.9892988403936328,
+      "embed_ms": 19.0752895499827,
+      "extract_ms": 6.625900846766751,
+      "clean_bit_acc": 1.0,
+      "clean_detection": 1.0,
+      "false_alarms": 0,
+      "false_alarm_trials": 5,
+      "unmarked_bit_acc": 0.5375
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "num_bits": 48,
+      "threshold": 41,
+      "psnr_mean": 37.79420752055488,
+      "psnr_min": 33.46126726539027,
+      "ssim_mean": 0.966153129018366,
+      "ssim_min": 0.934229015734377,
+      "embed_ms": 34.20062580003105,
+      "extract_ms": 24.67670803767419,
+      "clean_bit_acc": 0.9291666666666668,
+      "clean_detection": 0.75,
+      "false_alarms": 0,
+      "false_alarm_trials": 5,
+      "unmarked_bit_acc": 0.45833333333333337
+    },
+    {
+      "method": "lsb",
+      "num_bits": 32,
+      "threshold": 30,
+      "psnr_mean": 55.915060219143456,
+      "psnr_min": 55.90197906732676,
+      "ssim_mean": 0.9988721589082916,
+      "ssim_min": 0.9983324358725474,
+      "embed_ms": 2.628251550038385,
+      "extract_ms": 2.881163208062096,
+      "clean_bit_acc": 1.0,
+      "clean_detection": 1.0,
+      "false_alarms": 0,
+      "false_alarm_trials": 5,
+      "unmarked_bit_acc": 0.50625
+    }
+  ],
+  "summary": [
+    {
+      "method": "dct-qim",
+      "family": "No attack",
+      "level": "",
+      "attack": "No attack",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "JPEG",
+      "level": "q=90",
+      "attack": "JPEG q=90",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "JPEG",
+      "level": "q=70",
+      "attack": "JPEG q=70",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "JPEG",
+      "level": "q=50",
+      "attack": "JPEG q=50",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "JPEG",
+      "level": "q=30",
+      "attack": "JPEG q=30",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "WebP",
+      "level": "q=80",
+      "attack": "WebP q=80",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "WebP",
+      "level": "q=50",
+      "attack": "WebP q=50",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Resize",
+      "level": "×0.75",
+      "attack": "Resize ×0.75",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Resize",
+      "level": "×0.5",
+      "attack": "Resize ×0.5",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Resize",
+      "level": "×0.25",
+      "attack": "Resize ×0.25",
+      "n": 20,
+      "bit_acc_mean": 0.990625,
+      "bit_acc_std": 0.022316963839196406,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Crop",
+      "level": "90%",
+      "attack": "Crop 90%",
+      "n": 20,
+      "bit_acc_mean": 0.4765625,
+      "bit_acc_std": 0.1197633571621554,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Crop",
+      "level": "70%",
+      "attack": "Crop 70%",
+      "n": 20,
+      "bit_acc_mean": 0.503125,
+      "bit_acc_std": 0.08022186033120898,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Crop",
+      "level": "50%",
+      "attack": "Crop 50%",
+      "n": 20,
+      "bit_acc_mean": 0.49375,
+      "bit_acc_std": 0.10298285658302551,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Rotation",
+      "level": "2°",
+      "attack": "Rotation 2°",
+      "n": 20,
+      "bit_acc_mean": 0.5765625,
+      "bit_acc_std": 0.11459635342693064,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Rotation",
+      "level": "5°",
+      "attack": "Rotation 5°",
+      "n": 20,
+      "bit_acc_mean": 0.5125,
+      "bit_acc_std": 0.09802741963348827,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Rotation",
+      "level": "10°",
+      "attack": "Rotation 10°",
+      "n": 20,
+      "bit_acc_mean": 0.471875,
+      "bit_acc_std": 0.07899515412352837,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Rotation",
+      "level": "30°",
+      "attack": "Rotation 30°",
+      "n": 20,
+      "bit_acc_mean": 0.4953125,
+      "bit_acc_std": 0.11451110412859532,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Gaussian noise",
+      "level": "σ=5",
+      "attack": "Gaussian noise σ=5",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Gaussian noise",
+      "level": "σ=10",
+      "attack": "Gaussian noise σ=10",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Gaussian noise",
+      "level": "σ=20",
+      "attack": "Gaussian noise σ=20",
+      "n": 20,
+      "bit_acc_mean": 0.946875,
+      "bit_acc_std": 0.10462918151739503,
+      "detection_rate": 0.8,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Gaussian blur",
+      "level": "r=1",
+      "attack": "Gaussian blur r=1",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Gaussian blur",
+      "level": "r=2",
+      "attack": "Gaussian blur r=2",
+      "n": 20,
+      "bit_acc_mean": 0.921875,
+      "bit_acc_std": 0.1335000585205864,
+      "detection_rate": 0.7,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Gaussian blur",
+      "level": "r=3",
+      "attack": "Gaussian blur r=3",
+      "n": 20,
+      "bit_acc_mean": 0.809375,
+      "bit_acc_std": 0.19933973042271327,
+      "detection_rate": 0.45,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Median filter",
+      "level": "3×3",
+      "attack": "Median filter 3×3",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Median filter",
+      "level": "5×5",
+      "attack": "Median filter 5×5",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Brightness",
+      "level": "×0.7",
+      "attack": "Brightness ×0.7",
+      "n": 20,
+      "bit_acc_mean": 0.9921875,
+      "bit_acc_std": 0.02181912506838897,
+      "detection_rate": 0.95,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Brightness",
+      "level": "×1.3",
+      "attack": "Brightness ×1.3",
+      "n": 20,
+      "bit_acc_mean": 0.959375,
+      "bit_acc_std": 0.08620696390083575,
+      "detection_rate": 0.8,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Contrast",
+      "level": "×0.7",
+      "attack": "Contrast ×0.7",
+      "n": 20,
+      "bit_acc_mean": 0.990625,
+      "bit_acc_std": 0.024407030237208294,
+      "detection_rate": 0.95,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Contrast",
+      "level": "×1.3",
+      "attack": "Contrast ×1.3",
+      "n": 20,
+      "bit_acc_mean": 0.990625,
+      "bit_acc_std": 0.024407030237208294,
+      "detection_rate": 0.95,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Horizontal flip",
+      "level": "",
+      "attack": "Horizontal flip",
+      "n": 20,
+      "bit_acc_mean": 0.475,
+      "bit_acc_std": 0.13057864009860112,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "dct-qim",
+      "family": "Resize ×0.75 + JPEG q=75",
+      "level": "",
+      "attack": "Resize ×0.75 + JPEG q=75",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "No attack",
+      "level": "",
+      "attack": "No attack",
+      "n": 20,
+      "bit_acc_mean": 0.9291666666666668,
+      "bit_acc_std": 0.09395810236483067,
+      "detection_rate": 0.75,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "JPEG",
+      "level": "q=90",
+      "attack": "JPEG q=90",
+      "n": 20,
+      "bit_acc_mean": 0.5458333333333334,
+      "bit_acc_std": 0.09284283314648831,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "JPEG",
+      "level": "q=70",
+      "attack": "JPEG q=70",
+      "n": 20,
+      "bit_acc_mean": 0.5072916666666666,
+      "bit_acc_std": 0.07913239389711958,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "JPEG",
+      "level": "q=50",
+      "attack": "JPEG q=50",
+      "n": 20,
+      "bit_acc_mean": 0.4979166666666666,
+      "bit_acc_std": 0.06875,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "JPEG",
+      "level": "q=30",
+      "attack": "JPEG q=30",
+      "n": 20,
+      "bit_acc_mean": 0.49375,
+      "bit_acc_std": 0.06753985448936387,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "WebP",
+      "level": "q=80",
+      "attack": "WebP q=80",
+      "n": 20,
+      "bit_acc_mean": 0.5000000000000001,
+      "bit_acc_std": 0.06940971353732367,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "WebP",
+      "level": "q=50",
+      "attack": "WebP q=50",
+      "n": 20,
+      "bit_acc_mean": 0.5083333333333333,
+      "bit_acc_std": 0.07551903733496608,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Resize",
+      "level": "×0.75",
+      "attack": "Resize ×0.75",
+      "n": 20,
+      "bit_acc_mean": 0.5010416666666667,
+      "bit_acc_std": 0.09020496529509275,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Resize",
+      "level": "×0.5",
+      "attack": "Resize ×0.5",
+      "n": 20,
+      "bit_acc_mean": 0.4864583333333333,
+      "bit_acc_std": 0.03912841660623531,
+      "detection_rate": 0.0,
+      "errors": 8
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Resize",
+      "level": "×0.25",
+      "attack": "Resize ×0.25",
+      "n": 20,
+      "bit_acc_mean": 0.5,
+      "bit_acc_std": 0.0,
+      "detection_rate": 0.0,
+      "errors": 20
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Crop",
+      "level": "90%",
+      "attack": "Crop 90%",
+      "n": 20,
+      "bit_acc_mean": 0.503125,
+      "bit_acc_std": 0.08571467323821128,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Crop",
+      "level": "70%",
+      "attack": "Crop 70%",
+      "n": 20,
+      "bit_acc_mean": 0.5104166666666666,
+      "bit_acc_std": 0.06301868109272572,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Crop",
+      "level": "50%",
+      "attack": "Crop 50%",
+      "n": 20,
+      "bit_acc_mean": 0.5083333333333333,
+      "bit_acc_std": 0.0852386356061616,
+      "detection_rate": 0.0,
+      "errors": 8
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Rotation",
+      "level": "2°",
+      "attack": "Rotation 2°",
+      "n": 20,
+      "bit_acc_mean": 0.5760416666666666,
+      "bit_acc_std": 0.09300047602924764,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Rotation",
+      "level": "5°",
+      "attack": "Rotation 5°",
+      "n": 20,
+      "bit_acc_mean": 0.5187499999999999,
+      "bit_acc_std": 0.08252209300140982,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Rotation",
+      "level": "10°",
+      "attack": "Rotation 10°",
+      "n": 20,
+      "bit_acc_mean": 0.5125000000000001,
+      "bit_acc_std": 0.06984606089266755,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Rotation",
+      "level": "30°",
+      "attack": "Rotation 30°",
+      "n": 20,
+      "bit_acc_mean": 0.509375,
+      "bit_acc_std": 0.05836122844929767,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Gaussian noise",
+      "level": "σ=5",
+      "attack": "Gaussian noise σ=5",
+      "n": 20,
+      "bit_acc_mean": 0.8958333333333333,
+      "bit_acc_std": 0.15728821740147397,
+      "detection_rate": 0.75,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Gaussian noise",
+      "level": "σ=10",
+      "attack": "Gaussian noise σ=10",
+      "n": 20,
+      "bit_acc_mean": 0.8760416666666666,
+      "bit_acc_std": 0.1768349974395466,
+      "detection_rate": 0.75,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Gaussian noise",
+      "level": "σ=20",
+      "attack": "Gaussian noise σ=20",
+      "n": 20,
+      "bit_acc_mean": 0.4979166666666667,
+      "bit_acc_std": 0.0994559855190001,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Gaussian blur",
+      "level": "r=1",
+      "attack": "Gaussian blur r=1",
+      "n": 20,
+      "bit_acc_mean": 0.7072916666666667,
+      "bit_acc_std": 0.20639462521937058,
+      "detection_rate": 0.3,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Gaussian blur",
+      "level": "r=2",
+      "attack": "Gaussian blur r=2",
+      "n": 20,
+      "bit_acc_mean": 0.528125,
+      "bit_acc_std": 0.09182632875585181,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Gaussian blur",
+      "level": "r=3",
+      "attack": "Gaussian blur r=3",
+      "n": 20,
+      "bit_acc_mean": 0.5145833333333333,
+      "bit_acc_std": 0.07742043406692518,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Median filter",
+      "level": "3×3",
+      "attack": "Median filter 3×3",
+      "n": 20,
+      "bit_acc_mean": 0.7354166666666667,
+      "bit_acc_std": 0.20614475429227447,
+      "detection_rate": 0.5,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Median filter",
+      "level": "5×5",
+      "attack": "Median filter 5×5",
+      "n": 20,
+      "bit_acc_mean": 0.5666666666666667,
+      "bit_acc_std": 0.10573814617041266,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Brightness",
+      "level": "×0.7",
+      "attack": "Brightness ×0.7",
+      "n": 20,
+      "bit_acc_mean": 0.50625,
+      "bit_acc_std": 0.37355624855345865,
+      "detection_rate": 0.25,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Brightness",
+      "level": "×1.3",
+      "attack": "Brightness ×1.3",
+      "n": 20,
+      "bit_acc_mean": 0.5427083333333333,
+      "bit_acc_std": 0.44181773163388444,
+      "detection_rate": 0.4,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Contrast",
+      "level": "×0.7",
+      "attack": "Contrast ×0.7",
+      "n": 20,
+      "bit_acc_mean": 0.5125,
+      "bit_acc_std": 0.3740381182297987,
+      "detection_rate": 0.3,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Contrast",
+      "level": "×1.3",
+      "attack": "Contrast ×1.3",
+      "n": 20,
+      "bit_acc_mean": 0.6041666666666667,
+      "bit_acc_std": 0.37482634868251546,
+      "detection_rate": 0.4,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Horizontal flip",
+      "level": "",
+      "attack": "Horizontal flip",
+      "n": 20,
+      "bit_acc_mean": 0.5052083333333333,
+      "bit_acc_std": 0.07152693500042871,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "family": "Resize ×0.75 + JPEG q=75",
+      "level": "",
+      "attack": "Resize ×0.75 + JPEG q=75",
+      "n": 20,
+      "bit_acc_mean": 0.4875000000000001,
+      "bit_acc_std": 0.06468406123441676,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "No attack",
+      "level": "",
+      "attack": "No attack",
+      "n": 20,
+      "bit_acc_mean": 1.0,
+      "bit_acc_std": 0.0,
+      "detection_rate": 1.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "JPEG",
+      "level": "q=90",
+      "attack": "JPEG q=90",
+      "n": 20,
+      "bit_acc_mean": 0.51875,
+      "bit_acc_std": 0.0918558653543692,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "JPEG",
+      "level": "q=70",
+      "attack": "JPEG q=70",
+      "n": 20,
+      "bit_acc_mean": 0.475,
+      "bit_acc_std": 0.10298285658302551,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "JPEG",
+      "level": "q=50",
+      "attack": "JPEG q=50",
+      "n": 20,
+      "bit_acc_mean": 0.5234375,
+      "bit_acc_std": 0.10216169398923454,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "JPEG",
+      "level": "q=30",
+      "attack": "JPEG q=30",
+      "n": 20,
+      "bit_acc_mean": 0.4953125,
+      "bit_acc_std": 0.11060690176815369,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "WebP",
+      "level": "q=80",
+      "attack": "WebP q=80",
+      "n": 20,
+      "bit_acc_mean": 0.4984375,
+      "bit_acc_std": 0.12000773087076515,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "WebP",
+      "level": "q=50",
+      "attack": "WebP q=50",
+      "n": 20,
+      "bit_acc_mean": 0.484375,
+      "bit_acc_std": 0.10847846848568614,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Resize",
+      "level": "×0.75",
+      "attack": "Resize ×0.75",
+      "n": 20,
+      "bit_acc_mean": 0.509375,
+      "bit_acc_std": 0.06853660062331658,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Resize",
+      "level": "×0.5",
+      "attack": "Resize ×0.5",
+      "n": 20,
+      "bit_acc_mean": 0.50625,
+      "bit_acc_std": 0.06817945071647322,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Resize",
+      "level": "×0.25",
+      "attack": "Resize ×0.25",
+      "n": 20,
+      "bit_acc_mean": 0.509375,
+      "bit_acc_std": 0.1109705056535294,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Crop",
+      "level": "90%",
+      "attack": "Crop 90%",
+      "n": 20,
+      "bit_acc_mean": 0.6421875,
+      "bit_acc_std": 0.19402072819353605,
+      "detection_rate": 0.2,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Crop",
+      "level": "70%",
+      "attack": "Crop 70%",
+      "n": 20,
+      "bit_acc_mean": 0.6125,
+      "bit_acc_std": 0.21272965531396884,
+      "detection_rate": 0.2,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Crop",
+      "level": "50%",
+      "attack": "Crop 50%",
+      "n": 20,
+      "bit_acc_mean": 0.7296875,
+      "bit_acc_std": 0.229272584424632,
+      "detection_rate": 0.4,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Rotation",
+      "level": "2°",
+      "attack": "Rotation 2°",
+      "n": 20,
+      "bit_acc_mean": 0.509375,
+      "bit_acc_std": 0.10179060921813957,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Rotation",
+      "level": "5°",
+      "attack": "Rotation 5°",
+      "n": 20,
+      "bit_acc_mean": 0.49375,
+      "bit_acc_std": 0.10761984598576603,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Rotation",
+      "level": "10°",
+      "attack": "Rotation 10°",
+      "n": 20,
+      "bit_acc_mean": 0.49375,
+      "bit_acc_std": 0.10761984598576603,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Rotation",
+      "level": "30°",
+      "attack": "Rotation 30°",
+      "n": 20,
+      "bit_acc_mean": 0.49375,
+      "bit_acc_std": 0.10761984598576603,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Gaussian noise",
+      "level": "σ=5",
+      "attack": "Gaussian noise σ=5",
+      "n": 20,
+      "bit_acc_mean": 0.496875,
+      "bit_acc_std": 0.10453580427298582,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Gaussian noise",
+      "level": "σ=10",
+      "attack": "Gaussian noise σ=10",
+      "n": 20,
+      "bit_acc_mean": 0.5109375,
+      "bit_acc_std": 0.09231982029201528,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Gaussian noise",
+      "level": "σ=20",
+      "attack": "Gaussian noise σ=20",
+      "n": 20,
+      "bit_acc_mean": 0.5109375,
+      "bit_acc_std": 0.10747228930636027,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Gaussian blur",
+      "level": "r=1",
+      "attack": "Gaussian blur r=1",
+      "n": 20,
+      "bit_acc_mean": 0.915625,
+      "bit_acc_std": 0.14527049123961827,
+      "detection_rate": 0.8,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Gaussian blur",
+      "level": "r=2",
+      "attack": "Gaussian blur r=2",
+      "n": 20,
+      "bit_acc_mean": 0.58125,
+      "bit_acc_std": 0.14902023771957953,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Gaussian blur",
+      "level": "r=3",
+      "attack": "Gaussian blur r=3",
+      "n": 20,
+      "bit_acc_mean": 0.5859375,
+      "bit_acc_std": 0.13068143218816514,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Median filter",
+      "level": "3×3",
+      "attack": "Median filter 3×3",
+      "n": 20,
+      "bit_acc_mean": 0.75,
+      "bit_acc_std": 0.12022115038544591,
+      "detection_rate": 0.05,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Median filter",
+      "level": "5×5",
+      "attack": "Median filter 5×5",
+      "n": 20,
+      "bit_acc_mean": 0.634375,
+      "bit_acc_std": 0.10274551389233498,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Brightness",
+      "level": "×0.7",
+      "attack": "Brightness ×0.7",
+      "n": 20,
+      "bit_acc_mean": 0.3515625,
+      "bit_acc_std": 0.26752537116832487,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Brightness",
+      "level": "×1.3",
+      "attack": "Brightness ×1.3",
+      "n": 20,
+      "bit_acc_mean": 0.5921875,
+      "bit_acc_std": 0.2998168386177634,
+      "detection_rate": 0.2,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Contrast",
+      "level": "×0.7",
+      "attack": "Contrast ×0.7",
+      "n": 20,
+      "bit_acc_mean": 0.7515625,
+      "bit_acc_std": 0.18969419263316945,
+      "detection_rate": 0.25,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Contrast",
+      "level": "×1.3",
+      "attack": "Contrast ×1.3",
+      "n": 20,
+      "bit_acc_mean": 0.54375,
+      "bit_acc_std": 0.11875000000000001,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Horizontal flip",
+      "level": "",
+      "attack": "Horizontal flip",
+      "n": 20,
+      "bit_acc_mean": 0.5765625,
+      "bit_acc_std": 0.12750421255295843,
+      "detection_rate": 0.0,
+      "errors": 0
+    },
+    {
+      "method": "lsb",
+      "family": "Resize ×0.75 + JPEG q=75",
+      "level": "",
+      "attack": "Resize ×0.75 + JPEG q=75",
+      "n": 20,
+      "bit_acc_mean": 0.4984375,
+      "bit_acc_std": 0.08865036220315178,
+      "detection_rate": 0.0,
+      "errors": 0
+    }
+  ],
+  "false_positives": [
+    {
+      "method": "dct-qim",
+      "item": "coffee",
+      "matches": 21,
+      "bit_acc": 0.65625,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "dct-qim",
+      "item": "chelsea",
+      "matches": 17,
+      "bit_acc": 0.53125,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "dct-qim",
+      "item": "rocket",
+      "matches": 17,
+      "bit_acc": 0.53125,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "dct-qim",
+      "item": "hubble_deep_field",
+      "matches": 13,
+      "bit_acc": 0.40625,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "dct-qim",
+      "item": "immunohistochemistry",
+      "matches": 18,
+      "bit_acc": 0.5625,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "item": "coffee",
+      "matches": 17,
+      "bit_acc": 0.3541666666666667,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "item": "chelsea",
+      "matches": 25,
+      "bit_acc": 0.5208333333333334,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "item": "rocket",
+      "matches": 17,
+      "bit_acc": 0.3541666666666667,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "item": "hubble_deep_field",
+      "matches": 27,
+      "bit_acc": 0.5625,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "imwatermark-dwtdct",
+      "item": "immunohistochemistry",
+      "matches": 24,
+      "bit_acc": 0.5,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "lsb",
+      "item": "coffee",
+      "matches": 16,
+      "bit_acc": 0.5,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "lsb",
+      "item": "chelsea",
+      "matches": 16,
+      "bit_acc": 0.5,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "lsb",
+      "item": "rocket",
+      "matches": 15,
+      "bit_acc": 0.46875,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "lsb",
+      "item": "hubble_deep_field",
+      "matches": 17,
+      "bit_acc": 0.53125,
+      "detected": false,
+      "error": null
+    },
+    {
+      "method": "lsb",
+      "item": "immunohistochemistry",
+      "matches": 17,
+      "bit_acc": 0.53125,
+      "detected": false,
+      "error": null
+    }
+  ]
+}

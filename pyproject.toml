@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "markstress"
+description = "Stress-test image and video watermarks against real-world edits and get a clear robustness report."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Malek" }]
+keywords = ["watermarking", "robustness", "benchmark", "computer vision", "content provenance", "AI Act"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+  "numpy>=1.22",
+  "scipy>=1.8",
+  "pillow>=9.1",
+  "matplotlib>=3.5",
+]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+samples = ["scikit-image>=0.19"]
+imwatermark = ["invisible-watermark>=0.2.0"]
+test = ["pytest>=7", "scikit-image>=0.19"]
+
+[project.scripts]
+markstress = "markstress.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "markstress._version.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
