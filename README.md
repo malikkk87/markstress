@@ -40,7 +40,7 @@ markstress measures that, with numbers you can compare and reproduce.
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/markstress.git
+git clone https://github.com/malikkk87/markstress.git
 cd markstress
 pip install -e ".[samples]"       # scikit-image provides the sample photos
 pip install -e ".[imwatermark]"   # optional: the invisible-watermark baselines
@@ -177,9 +177,7 @@ Five images show how the tool works. Use a few hundred to draw conclusions.
 - AV1 re-encoding and presets that mimic specific platforms.
 
 ## Author
-
-Built by Malek, PhD researcher in deep-learning image and video watermarking. Need a watermark tested,
-compared or integrated? Contact me on [Upwork](https://www.upwork.com/freelancers/<your-profile>).
+Built by Malek, PhD researcher in deep-learning image and video watermarking.
 
 ## License
 
