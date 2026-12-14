@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+markstress-report*/
+markstress-video-report*/
+social-media-report/
+runs/
