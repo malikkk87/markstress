@@ -20,10 +20,10 @@ markstress measures that, with numbers you can compare and reproduce.
 
 ## Features
 
-- **31 image attacks** in the `standard` suite: JPEG and WebP compression, resizing, cropping, rotation,
+- **30 image attacks** in the `standard` suite: JPEG and WebP compression, resizing, cropping, rotation,
   Gaussian noise, blur, median filtering, brightness and contrast changes, flipping, and a social-media
   style resize + JPEG.
-- **13 video attacks** in the `video` suite: H.264 and H.265 re-encoding at several quality levels,
+- **12 video attacks** in the `video` suite: H.264 and H.265 re-encoding at several quality levels,
   downscaling, cropping, frame dropping and trimming (with ffmpeg).
 - **Metrics that answer the real question**: imperceptibility (PSNR, SSIM), bit accuracy, and the
   **detection rate at a false-positive rate you choose**, with the threshold derived from the binomial law.
@@ -162,12 +162,12 @@ Five images show how the tool works. Use a few hundred to draw conclusions.
 | Suite | Content |
 |---|---|
 | `none` | no attack: imperceptibility and clean decoding only |
-| `quick` | 9 image attacks for a fast check |
-| `standard` | 31 image attacks (default for `markstress images`) |
-| `video-quick` | 5 video attacks |
-| `video` | 13 video attacks (default for `markstress video`) |
+| `quick` | 8 image attacks for a fast check |
+| `standard` | 30 image attacks (default for `markstress images`) |
+| `video-quick` | 4 video attacks |
+| `video` | 12 video attacks (default for `markstress video`) |
 
-`markstress list` prints every attack of every suite.
+Every suite also runs a no-attack reference, to measure decoding on unedited content. `markstress list` prints every attack of every suite.
 
 ## Roadmap
 
@@ -177,6 +177,7 @@ Five images show how the tool works. Use a few hundred to draw conclusions.
 - AV1 re-encoding and presets that mimic specific platforms.
 
 ## Author
+
 Built by Malek, PhD researcher in deep-learning image and video watermarking.
 
 ## License
